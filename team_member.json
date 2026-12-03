@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Sakshi",
+    "role": "Frontend Developer",
+    "skills": ["react", "javascript", "ui", "bug"]
+  },
+  {
+    "name": "Mohit",
+    "role": "Backend Engineer",
+    "skills": ["database", "api", "performance"]
+  },
+  {
+    "name": "Arjun",
+    "role": "UI UX Designer",
+    "skills": ["design", "figma", "ui"]
+  },
+  {
+    "name": "Lata",
+    "role": "QA Engineer",
+    "skills": ["testing", "automation", "unit test"]
+  }
+]
+
+
+
+
+
+

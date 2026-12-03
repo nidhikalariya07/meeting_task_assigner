@@ -1,0 +1,30 @@
+[
+    {
+        "task": "Sarkshi, we need someone to fix the critical log-in bug reported by users yesterday.",
+        "assigned_to": "sakshi",
+        "deadline": "Not Mentioned",
+        "priority": "Critical",
+        "dependency": null
+    },
+    {
+        "task": "Also, we need to update the API documentation before Friday's release.",
+        "assigned_to": "mohit",
+        "deadline": "friday",
+        "priority": "Medium",
+        "dependency": null
+    },
+    {
+        "task": "Please create the designs and share them by next Monday.",
+        "assigned_to": "sakshi",
+        "deadline": "monday",
+        "priority": "Medium",
+        "dependency": null
+    },
+    {
+        "task": "Later, please work on the testing once the log-in bug is fixed.",
+        "assigned_to": "sakshi",
+        "deadline": "Not Mentioned",
+        "priority": "Medium",
+        "dependency": "the log-in bug is fixed."
+    }
+]
